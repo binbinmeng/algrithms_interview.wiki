@@ -21,10 +21,8 @@ Welcome to the algrithms_interview wiki!
 # 5． 最长公共子序列
 # 6． 计算矩阵连乘积
 # 7. 最大子数组和
-* * 给定一个数组int[] a = {-9,1,3,5,-1,7,-5,3,1};
-* * 计算数组中连续的最大和以及出现的位置
-
-** 输出：下标1到5位连续的最大和为15
+* * 给定一个数组int[] a = {-9,1,3,5,-1,7,-5,3,1};计算数组中连续的最大和以及出现的位置
+* * 输出：下标1到5位连续的最大和为15
 * 相关参考：
 * https://blog.csdn.net/u013007900/article/details/56298701
 * https://blog.csdn.net/fuck_you_sb/article/details/79450393
