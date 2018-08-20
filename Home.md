@@ -1,6 +1,6 @@
 Welcome to the algrithms_interview wiki!
 # algrithms_interview
-# 一. 单链表相问题
+# 一. 单链表相关问题
 ## 1. 链表的冒泡排序
 ## 2. 删除无头非尾节点
 ## 3. 反转链表
@@ -55,3 +55,5 @@ Welcome to the algrithms_interview wiki!
 * 相关参考：
 * https://blog.csdn.net/u013007900/article/details/56298701
 * https://blog.csdn.net/fuck_you_sb/article/details/79450393
+# 三. 二叉树相关问题
+# 四. 栈和队列相关问题
