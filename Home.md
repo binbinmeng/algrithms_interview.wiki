@@ -1,9 +1,10 @@
 Welcome to the algrithms_interview wiki!
 # algrithms_interview
-1. Iterate Method to Solve Problems
-* A. Get Greast Common Divisor Number
-  eg. intput a=9, b=3, gcd(a,b)=3
-* B. Judge a string wether is a Palindrome number
-  eg. input s="level", return true,s="hello", return false
-* C. 
+# 1. 单链表相问题
+* 1.链表的冒泡排序
+* 2.删除无头非尾节点
+* 3.反转链表
+* 4.在当前节点前插入一个数据x
+* 5.查找链表的中间节点。
+* 6.删除单链表的倒数第K个节点（K>1&&K<总长度）
 
